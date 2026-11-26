@@ -1,0 +1,28 @@
+node_modules/
+dist/
+.vite/
+coverage/
+test-results/
+playwright-report/
+local-sync/data/
+.tmp*/
+/nul
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+!downloads/shunshou.apk
+*.aab
+*.jks
+*.keystore
+.idea/
+*.log
+.env
+.env.*
+!.env.example
+
+# 本地凭据，绝不入库
+functions/*.local.mjs
